@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    padding: 20px;
+    gap: 20px;
+    grid-template-areas: "nav nav meet"
+                         "team sync people"
+                         "team touch people"
+                         "you touch people"
+}
+section{
+    border: 1px solid white;
+    border-radius: 10px;
+}
+.nav{
+     grid-area: nav;
+     background-color: oldlace;
+     }
+.meet{ 
+    grid-area: meet;
+    background-color: rgb(0, 77, 65);
+ }
+.team{ 
+    grid-area: team;
+    background-color: rgb(213, 0, 0);
+ }
+.sync{ 
+    grid-area: sync; 
+    background-color: oldlace;    
+}
+.touch{ 
+    grid-area: touch;
+    background-color: rgb(0, 77, 65);
+}
+.people{
+     grid-area: people;
+     background-color: oldlace;
+    }
+.you{
+     grid-area: you;
+     background-color: oldlace;
+     }
