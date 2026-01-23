@@ -28,7 +28,22 @@ section{
 .nav{
      grid-area: nav;
      background-color: oldlace;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
      }
+.nav img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+}
+.nav p{
+    color: rgb(0, 77, 65);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 100;
+    font-size: 100px;
+}
 .meet{ 
     grid-area: meet;
     background-color: rgb(0, 77, 65);
@@ -58,6 +73,21 @@ section{
 .touch{ 
     grid-area: touch;
     background-color: rgb(0, 77, 65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 30px;
+}
+.touch>div{
+    height: 80px;
+    width: 300px;
+    background-color: black;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.5;
 }
 .people{
      grid-area: people;
