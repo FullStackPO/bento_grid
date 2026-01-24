@@ -47,10 +47,55 @@ section{
 .meet{ 
     grid-area: meet;
     background-color: rgb(0, 77, 65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }.meet img{
+    transform: rotate(35deg);
+    height: 180px;
+    width:180px;
  }
 .team{ 
     grid-area: team;
     background-color: rgb(213, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+ .team>div{
+    background-color: oldlace;
+    height: 300px;
+    width: 350px;
+    border-radius: 15px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+ }
+ .date{
+    display: flex;
+    justify-content: space-between;
+    color: rgb(213, 0, 0);
+    font-weight: 900;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+ .Adaptation{
+     color: rgb(213, 0, 0);
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     font-family: 400;
+     letter-spacing: -1px;
+     font-size: 50px;
+     text-align: center;
+ }
+ .Adaptation img{
+    height: 60px;
+    width: 60px;
+    object-fit: cover;
+ }
+ .hr{
+     color: rgb(213, 0, 0);
+    font-weight: 900;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
  }
 .sync{ 
     grid-area: sync; 
